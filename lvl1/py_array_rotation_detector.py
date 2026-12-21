@@ -1,18 +1,18 @@
 def array_rotation_detector(arr1: list, arr2: list) -> bool:
-    if arr1 == [] and arr2 == []:
-        return True
- 
     if len(arr1) != len(arr2):
         return False
+    if not arr1 and not arr2:
+        return True
 
     n = len(arr1)
-    double = arr1 + arr1
+    arr3 = arr1 + arr1
 
     for i in range(n):
-        if double[i:i + n] == arr2:
+        # print("arr3:", arr3[i:n + i])
+        if arr2 == arr3[i:n + i]:
             return True
+    
     return False
-
 # TESTS
 # cmp = [True, True, True, False, False, True]
 # out = []
