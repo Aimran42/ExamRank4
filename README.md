@@ -99,4 +99,8 @@ def constellation_mapper(stars: list[tuple[int, int]], dim: int) -> list[str]:
 <br>Output<br>
 ['...', '***', '...']
 
+
+
+
+
 ```````
