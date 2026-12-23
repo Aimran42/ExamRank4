@@ -1,102 +1,57 @@
 # ExamRank4
 <br>Source : <a>https://42exam.net/</a>
-### Level1 :py_array_rotation_detector
 
-Assignment <br>
-<p>
-Write a Python function that takes two lists (arrays) as parameters and determines if the second list is a rotation of the first list (left or right).
-
-A rotation means that the elements are shifted circularly. For example, shifting [1, 2, 3] to the right by one position results in [3, 1, 2].
-
-The function must return True if arr2 is a rotation of arr1, and False otherwise.
-If the arrays have different lengths, they cannot be rotations of each other.
-Two empty arrays are considered rotations of each other.    
-</p>
-
-<br>Function signature<br>
-```python
+#01
+Level 1
+py_array_rotation_detector
 def array_rotation_detector(arr1: list, arr2: list) -> bool:
-```
 
+py_array_rotation_detector.py
+→
 
-<br>Examples<br>
-
-<br>Input<br>
-```array_rotation_detector([1, 2, 3, 4, 5], [4, 5, 1, 2, 3])```
-<br>Output<br>
-True
-
-<br>Input<br>
-```array_rotation_detector([1, 2, 3, 4, 5], [5, 1, 2, 3, 4])```
-<br>Output<br>
-True
-
-<br>Input<br>
-```array_rotation_detector([1, 2, 3], [3, 2, 1])```
-<br>Output<br>
-False
-
-<br>Input<br>
-```array_rotation_detector([1, 2], [1, 2, 3])```
-<br>Output<br>
-False
-
-
-<br>Input<br>
-```array_rotation_detector([], [])```
-<br>Output<br>
-
-True
-
-### Level1 :py_constellation_mapper
-
-Assignment <br>
-<p>
-Write a function that maps a constellation of stars onto a grid and returns the visual representation as a list of strings.
-
-The function should:
-- Take a list of star coordinates as tuples (row, col) and grid size as integer
-- Return a list of strings representing the grid
-- Stars are represented by '*' and empty spaces by '.'
-- Grid coordinates start from (0, 0) at top-left
-- Ignore coordinates outside the grid boundaries
-- Handle duplicate coordinates (star appears only once)
-</p>
-
-<br>Function signature<br>
-```python
+#02
+Level 1
+py_constellation_mapper
 def constellation_mapper(stars: list[tuple[int, int]], dim: int) -> list[str]:
-```
-<br>Examples<br>
 
-<br>Input<br>
-```constellation_mapper([(0, 0), (1, 1), (2, 2)], 3)```
-<br>Output<br>
-['*..', '.*.', '..*']
+py_constellation_mapper.py
+→
 
-<br>Input<br>
-```constellation_mapper([(1, 1), (0, 1), (2, 1), (1, 0), (1, 2)], 3)```
-<br>Output<br>
-['.*.', '***', '.*.']
+#03
+Level 2
+py_list_intersection_finder
+def list_intersection_finder(lists: list[list[int]]) -> list[int]:
 
-<br>Input<br>
-```constellation_mapper([], 2)```
-<br>Output<br>
-['..', '..']
+py_list_intersection_finder.py
+→
 
-<br>Input<br>
-```constellation_mapper([(0, 0), (0, 0), (1, 1)], 2)```
-<br>Output<br>
-['*.', '.*']
+#04
+Level 2
+py_merge_sorted_lists
+def merge_sorted_lists(lists: list[list[int]]) -> list[int]:
 
-<br>Input<br>
-```constellation_mapper([(0, 0), (5, 5)], 3)```
-<br>Output<br>
-['*..', '...', '...']
+py_merge_sorted_lists.py
+→
 
-<br>Input<br>
-```constellation_mapper([(1, 0), (1, 1), (1, 2)], 3)```
-<br>Output<br>
-['...', '***', '...']
+#05
+Level 3
+py_palindrome_partitioner
+def palindrome_partitioner(s: str) -> int:
 
-```````
+py_palindrome_partitioner.py
+→
+
+#06
+Level 3
+py_package_dependency_resolver
+def package_dependency_resolver(packages: dict[str, list[str]]) -> list[str]:
+
+py_package_dependency_resolver.py
+→
+
+#07
+Level 4
+py_sliding_window_maximum
+def sliding_window_maximum(nums: list[int], k: int) -> list[int]:
+
+py_sliding_window_maximum.py
